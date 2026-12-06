@@ -1,5 +1,8 @@
 # 📚 Padhai
 
+<p align="center"><a href="https://sagar-coder29.github.io/profile/"><b>🌐 Portfolio · sagar-coder29.github.io/profile</b></a></p>
+
+
 > An AI-powered study assistant that helps you learn from PDF documents using local LLM ✨
 
 ![Padhai Screenshot](assets/screenshot.png)
